@@ -3,7 +3,7 @@
     {
       "_id": "d6d206e5-2ca4-443d-8404-dc05284e2d15",
       "isRemoteWork": true,
-      "user_avatar": "/assets/profile-photo.jpg",
+      "user_avatar": "/assets/images/profile-photo.jpg",
       "first_name": "Luffy",
       "last_name": "Monkey",
       "first_native_name": "Luffy",
@@ -42,7 +42,7 @@
     {
       "_id": "d6d206e5-2ca4-443d-8404-dc05289989d15",
       "isRemoteWork": true,
-      "user_avatar": "/assets/cat.jpg",
+      "user_avatar": "/assets/images/cat.jpg",
       "first_name": "Megumi",
       "last_name": "Fushiguro",
       "first_native_name": "Megumi",
@@ -74,7 +74,7 @@
     {
       "_id": "d6d206e5-2ca4-443d-8404-dc052ddfde2ddd",
       "isRemoteWork": false,
-      "user_avatar": "/assets/satoru.jpg",
+      "user_avatar": "/assets/images/satoru.jpg",
       "first_name": "Gojo0",
       "last_name": "Satoru",
       "first_native_name": "Gojo",
@@ -106,7 +106,7 @@
     {
       "_id": "d6d206e5-2ca4-443d-8404-dc84e2d15",
       "isRemoteWork": true,
-      "user_avatar": "/assets/eren.jpg",
+      "user_avatar": "/assets/images/eren.jpg",
       "first_name": "Eren",
       "last_name": "Yeger",
       "first_native_name": "Eren",
@@ -145,7 +145,7 @@
     {
       "_id": "d6d206e5-2ca4-443d-8404-dc05dffd284e2d15",
       "isRemoteWork": false,
-      "user_avatar": "/assets/tanjiro.jpg",
+      "user_avatar": "/assets/images/tanjiro.jpg",
       "first_name": "Tanjiro",
       "last_name": "Kamado",
       "first_native_name": "Tanjiro",
